@@ -1,0 +1,3803 @@
+[
+  {
+    "id": 1630173,
+    "firstName": "Precious",
+    "lastName": "Achiuwa",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1630173"
+  },
+  {
+    "id": 203500,
+    "firstName": "Steven",
+    "lastName": "Adams",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=203500"
+  },
+  {
+    "id": 1628389,
+    "firstName": "Bam",
+    "lastName": "Adebayo",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1628389"
+  },
+  {
+    "id": 1630534,
+    "firstName": "Ochai",
+    "lastName": "Agbaji",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1630534"
+  },
+  {
+    "id": 1630583,
+    "firstName": "Santi",
+    "lastName": "Aldama",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1630583"
+  },
+  {
+    "id": 1641725,
+    "firstName": "Trey",
+    "lastName": "Alexander",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1641725"
+  },
+  {
+    "id": 1629638,
+    "firstName": "Nickeil",
+    "lastName": "Alexander-Walker",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1629638"
+  },
+  {
+    "id": 1628960,
+    "firstName": "Grayson",
+    "lastName": "Allen",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1628960"
+  },
+  {
+    "id": 1628386,
+    "firstName": "Jarrett",
+    "lastName": "Allen",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1628386"
+  },
+  {
+    "id": 1630631,
+    "firstName": "Jose",
+    "lastName": "Alvarado",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1630631"
+  },
+  {
+    "id": 203937,
+    "firstName": "Kyle",
+    "lastName": "Anderson",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=203937"
+  },
+  {
+    "id": 1630828,
+    "firstName": "Alex",
+    "lastName": "Antetokounmpo",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1630828"
+  },
+  {
+    "id": 203507,
+    "firstName": "Giannis",
+    "lastName": "Antetokounmpo",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=203507"
+  },
+  {
+    "id": 203648,
+    "firstName": "Thanasis",
+    "lastName": "Antetokounmpo",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=203648"
+  },
+  {
+    "id": 1630175,
+    "firstName": "Cole",
+    "lastName": "Anthony",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1630175"
+  },
+  {
+    "id": 1628384,
+    "firstName": "OG",
+    "lastName": "Anunoby",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1628384"
+  },
+  {
+    "id": 1630166,
+    "firstName": "Deni",
+    "lastName": "Avdija",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1630166"
+  },
+  {
+    "id": 1629028,
+    "firstName": "Deandre",
+    "lastName": "Ayton",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1629028"
+  },
+  {
+    "id": 1628963,
+    "firstName": "Marvin",
+    "lastName": "Bagley III",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1628963"
+  },
+  {
+    "id": 1642846,
+    "firstName": "Ace",
+    "lastName": "Bailey",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1642846"
+  },
+  {
+    "id": 1631116,
+    "firstName": "Patrick",
+    "lastName": "Baldwin Jr.",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1631116"
+  },
+  {
+    "id": 1630163,
+    "firstName": "LaMelo",
+    "lastName": "Ball",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1630163"
+  },
+  {
+    "id": 1628366,
+    "firstName": "Lonzo",
+    "lastName": "Ball",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1628366"
+  },
+  {
+    "id": 1628964,
+    "firstName": "Mo",
+    "lastName": "Bamba",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1628964"
+  },
+  {
+    "id": 1631094,
+    "firstName": "Paolo",
+    "lastName": "Banchero",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1631094"
+  },
+  {
+    "id": 1630217,
+    "firstName": "Desmond",
+    "lastName": "Bane",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1630217"
+  },
+  {
+    "id": 1631230,
+    "firstName": "Dominick",
+    "lastName": "Barlow",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1631230"
+  },
+  {
+    "id": 203084,
+    "firstName": "Harrison",
+    "lastName": "Barnes",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=203084"
+  },
+  {
+    "id": 1630567,
+    "firstName": "Scottie",
+    "lastName": "Barnes",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1630567"
+  },
+  {
+    "id": 1642964,
+    "firstName": "Brooks",
+    "lastName": "Barnhizer",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1642964"
+  },
+  {
+    "id": 1629628,
+    "firstName": "RJ",
+    "lastName": "Barrett",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1629628"
+  },
+  {
+    "id": 1629646,
+    "firstName": "Charles",
+    "lastName": "Bassey",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1629646"
+  },
+  {
+    "id": 1642926,
+    "firstName": "Tamar",
+    "lastName": "Bates",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1642926"
+  },
+  {
+    "id": 1642419,
+    "firstName": "Jamison",
+    "lastName": "Battle",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642419"
+  },
+  {
+    "id": 201587,
+    "firstName": "Nicolas",
+    "lastName": "Batum",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=201587"
+  },
+  {
+    "id": 203078,
+    "firstName": "Bradley",
+    "lastName": "Beal",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=203078"
+  },
+  {
+    "id": 1630699,
+    "firstName": "MarJon",
+    "lastName": "Beauchamp",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1630699"
+  },
+  {
+    "id": 1642866,
+    "firstName": "Joan",
+    "lastName": "Beringer",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1642866"
+  },
+  {
+    "id": 1630180,
+    "firstName": "Saddiq",
+    "lastName": "Bey",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1630180"
+  },
+  {
+    "id": 1629048,
+    "firstName": "Goga",
+    "lastName": "Bitadze",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1629048"
+  },
+  {
+    "id": 202687,
+    "firstName": "Bismack",
+    "lastName": "Biyombo",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=202687"
+  },
+  {
+    "id": 1641710,
+    "firstName": "Anthony",
+    "lastName": "Black",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1641710"
+  },
+  {
+    "id": 203992,
+    "firstName": "Bogdan",
+    "lastName": "Bogdanovi\u0107",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=203992"
+  },
+  {
+    "id": 1641737,
+    "firstName": "Adem",
+    "lastName": "Bona",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1641737"
+  },
+  {
+    "id": 1626164,
+    "firstName": "Devin",
+    "lastName": "Booker",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1626164"
+  },
+  {
+    "id": 1628449,
+    "firstName": "Chris",
+    "lastName": "Boucher",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1628449"
+  },
+  {
+    "id": 1631123,
+    "firstName": "Jamaree",
+    "lastName": "Bouyea",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1631123"
+  },
+  {
+    "id": 1628396,
+    "firstName": "Tony",
+    "lastName": "Bradley",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1628396"
+  },
+  {
+    "id": 1631103,
+    "firstName": "Malaki",
+    "lastName": "Branham",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1631103"
+  },
+  {
+    "id": 1631128,
+    "firstName": "Christian",
+    "lastName": "Braun",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1631128"
+  },
+  {
+    "id": 1642886,
+    "firstName": "Koby",
+    "lastName": "Brea",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1642886"
+  },
+  {
+    "id": 1628969,
+    "firstName": "Mikal",
+    "lastName": "Bridges",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1628969"
+  },
+  {
+    "id": 1628970,
+    "firstName": "Miles",
+    "lastName": "Bridges",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1628970"
+  },
+  {
+    "id": 1628415,
+    "firstName": "Dillon",
+    "lastName": "Brooks",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1628415"
+  },
+  {
+    "id": 1641780,
+    "firstName": "Johni",
+    "lastName": "Broome",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1641780"
+  },
+  {
+    "id": 1628971,
+    "firstName": "Bruce",
+    "lastName": "Brown",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1628971"
+  },
+  {
+    "id": 1627759,
+    "firstName": "Jaylen",
+    "lastName": "Brown",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1627759"
+  },
+  {
+    "id": 1641738,
+    "firstName": "Kobe",
+    "lastName": "Brown",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1641738"
+  },
+  {
+    "id": 1628973,
+    "firstName": "Jalen",
+    "lastName": "Brunson",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1628973"
+  },
+  {
+    "id": 1642868,
+    "firstName": "Carter",
+    "lastName": "Bryant",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1642868"
+  },
+  {
+    "id": 1628418,
+    "firstName": "Thomas",
+    "lastName": "Bryant",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1628418"
+  },
+  {
+    "id": 1641723,
+    "firstName": "Kobe",
+    "lastName": "Bufkin",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1641723"
+  },
+  {
+    "id": 202710,
+    "firstName": "Jimmy",
+    "lastName": "Butler III",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=202710"
+  },
+  {
+    "id": 1641824,
+    "firstName": "Matas",
+    "lastName": "Buzelis",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1641824"
+  },
+  {
+    "id": 1631288,
+    "firstName": "Jamal",
+    "lastName": "Cain",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1631288"
+  },
+  {
+    "id": 203484,
+    "firstName": "Kentavious",
+    "lastName": "Caldwell-Pope",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=203484"
+  },
+  {
+    "id": 1641739,
+    "firstName": "Toumani",
+    "lastName": "Camara",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1641739"
+  },
+  {
+    "id": 203991,
+    "firstName": "Clint",
+    "lastName": "Capela",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=203991"
+  },
+  {
+    "id": 1642928,
+    "firstName": "Dylan",
+    "lastName": "Cardwell",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1642928"
+  },
+  {
+    "id": 1642382,
+    "firstName": "Branden",
+    "lastName": "Carlson",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1642382"
+  },
+  {
+    "id": 1642267,
+    "firstName": "Bub",
+    "lastName": "Carrington",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642267"
+  },
+  {
+    "id": 1642269,
+    "firstName": "Devin",
+    "lastName": "Carter",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1642269"
+  },
+  {
+    "id": 1628975,
+    "firstName": "Jevon",
+    "lastName": "Carter",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1628975"
+  },
+  {
+    "id": 1628976,
+    "firstName": "Wendell",
+    "lastName": "Carter Jr.",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1628976"
+  },
+  {
+    "id": 1627936,
+    "firstName": "Alex",
+    "lastName": "Caruso",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1627936"
+  },
+  {
+    "id": 1642264,
+    "firstName": "Stephon",
+    "lastName": "Castle",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1642264"
+  },
+  {
+    "id": 1630658,
+    "firstName": "Colin",
+    "lastName": "Castleton",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1630658"
+  },
+  {
+    "id": 1630577,
+    "firstName": "Julian",
+    "lastName": "Champagnie",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1630577"
+  },
+  {
+    "id": 1630551,
+    "firstName": "Justin",
+    "lastName": "Champagnie",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1630551"
+  },
+  {
+    "id": 1642353,
+    "firstName": "Cam",
+    "lastName": "Christie",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1642353"
+  },
+  {
+    "id": 1631108,
+    "firstName": "Max",
+    "lastName": "Christie",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1631108"
+  },
+  {
+    "id": 1630619,
+    "firstName": "Moussa",
+    "lastName": "Cisse",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1630619"
+  },
+  {
+    "id": 1631321,
+    "firstName": "Sidy",
+    "lastName": "Cissoko",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1631321"
+  },
+  {
+    "id": 1641740,
+    "firstName": "Jaylen",
+    "lastName": "Clark",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1641740"
+  },
+  {
+    "id": 1629634,
+    "firstName": "Brandon",
+    "lastName": "Clarke",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1629634"
+  },
+  {
+    "id": 203903,
+    "firstName": "Jordan",
+    "lastName": "Clarkson",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=203903"
+  },
+  {
+    "id": 1629651,
+    "firstName": "Nic",
+    "lastName": "Claxton",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1629651"
+  },
+  {
+    "id": 1642383,
+    "firstName": "Walter",
+    "lastName": "Clayton Jr.",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1642383"
+  },
+  {
+    "id": 1642363,
+    "firstName": "Nique",
+    "lastName": "Clifford",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1642363"
+  },
+  {
+    "id": 1642270,
+    "firstName": "Donovan",
+    "lastName": "Clingan",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1642270"
+  },
+  {
+    "id": 1641730,
+    "firstName": "Noah",
+    "lastName": "Clowney",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1641730"
+  },
+  {
+    "id": 1629599,
+    "firstName": "Amir",
+    "lastName": "Coffey",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1629599"
+  },
+  {
+    "id": 1642268,
+    "firstName": "Isaiah",
+    "lastName": "Collier",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1642268"
+  },
+  {
+    "id": 1628381,
+    "firstName": "John",
+    "lastName": "Collins",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1628381"
+  },
+  {
+    "id": 1628380,
+    "firstName": "Zach",
+    "lastName": "Collins",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1628380"
+  },
+  {
+    "id": 201144,
+    "firstName": "Mike",
+    "lastName": "Conley",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=201144"
+  },
+  {
+    "id": 1626192,
+    "firstName": "Pat",
+    "lastName": "Connaughton",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1626192"
+  },
+  {
+    "id": 1631451,
+    "firstName": "Javonte",
+    "lastName": "Cooke",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1631451"
+  },
+  {
+    "id": 1630536,
+    "firstName": "Sharife",
+    "lastName": "Cooper",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1630536"
+  },
+  {
+    "id": 1641731,
+    "firstName": "Bilal",
+    "lastName": "Coulibaly",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1641731"
+  },
+  {
+    "id": 1642907,
+    "firstName": "Cedric",
+    "lastName": "Coward",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1642907"
+  },
+  {
+    "id": 1642384,
+    "firstName": "Isaiah",
+    "lastName": "Crawford",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1642384"
+  },
+  {
+    "id": 1643018,
+    "firstName": "LJ",
+    "lastName": "Cryer",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1643018"
+  },
+  {
+    "id": 1630595,
+    "firstName": "Cade",
+    "lastName": "Cunningham",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1630595"
+  },
+  {
+    "id": 203552,
+    "firstName": "Seth",
+    "lastName": "Curry",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=203552"
+  },
+  {
+    "id": 201939,
+    "firstName": "Stephen",
+    "lastName": "Curry",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=201939"
+  },
+  {
+    "id": 1641783,
+    "firstName": "Tristan",
+    "lastName": "da Silva",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1641783"
+  },
+  {
+    "id": 1642359,
+    "firstName": "Pac\u00f4me",
+    "lastName": "Dadiet",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1642359"
+  },
+  {
+    "id": 1630700,
+    "firstName": "Dyson",
+    "lastName": "Daniels",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1630700"
+  },
+  {
+    "id": 1642368,
+    "firstName": "N'Faly",
+    "lastName": "Dante",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1642368"
+  },
+  {
+    "id": 203076,
+    "firstName": "Anthony",
+    "lastName": "Davis",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=203076"
+  },
+  {
+    "id": 1631120,
+    "firstName": "JD",
+    "lastName": "Davison",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1631120"
+  },
+  {
+    "id": 1642856,
+    "firstName": "Egor",
+    "lastName": "D\u00ebmin",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1642856"
+  },
+  {
+    "id": 1642484,
+    "firstName": "RayJ",
+    "lastName": "Dennis",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1642484"
+  },
+  {
+    "id": 201942,
+    "firstName": "DeMar",
+    "lastName": "DeRozan",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=201942"
+  },
+  {
+    "id": 1631217,
+    "firstName": "Moussa",
+    "lastName": "Diabat\u00e9",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1631217"
+  },
+  {
+    "id": 1642885,
+    "firstName": "Mohamed",
+    "lastName": "Diawara",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1642885"
+  },
+  {
+    "id": 1641711,
+    "firstName": "Gradey",
+    "lastName": "Dick",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1641711"
+  },
+  {
+    "id": 1630621,
+    "firstName": "Hunter",
+    "lastName": "Dickinson",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1630621"
+  },
+  {
+    "id": 1631172,
+    "firstName": "Ousmane",
+    "lastName": "Dieng",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1631172"
+  },
+  {
+    "id": 1642265,
+    "firstName": "Rob",
+    "lastName": "Dillingham",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1642265"
+  },
+  {
+    "id": 1628978,
+    "firstName": "Donte",
+    "lastName": "DiVincenzo",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1628978"
+  },
+  {
+    "id": 1629029,
+    "firstName": "Luka",
+    "lastName": "Don\u010di\u0107",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1629029"
+  },
+  {
+    "id": 1629652,
+    "firstName": "Luguentz",
+    "lastName": "Dort",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1629652"
+  },
+  {
+    "id": 1630245,
+    "firstName": "Ayo",
+    "lastName": "Dosunmu",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1630245"
+  },
+  {
+    "id": 203083,
+    "firstName": "Andre",
+    "lastName": "Drummond",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=203083"
+  },
+  {
+    "id": 1627739,
+    "firstName": "Kris",
+    "lastName": "Dunn",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1627739"
+  },
+  {
+    "id": 1642346,
+    "firstName": "Ryan",
+    "lastName": "Dunn",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1642346"
+  },
+  {
+    "id": 201142,
+    "firstName": "Kevin",
+    "lastName": "Durant",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=201142"
+  },
+  {
+    "id": 1631105,
+    "firstName": "Jalen",
+    "lastName": "Duren",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1631105"
+  },
+  {
+    "id": 1642365,
+    "firstName": "Nikola",
+    "lastName": "\u0110uri\u0161i\u0107",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1642365"
+  },
+  {
+    "id": 1631106,
+    "firstName": "Tari",
+    "lastName": "Eason",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1631106"
+  },
+  {
+    "id": 1641744,
+    "firstName": "Zach",
+    "lastName": "Edey",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1641744"
+  },
+  {
+    "id": 1642845,
+    "firstName": "VJ",
+    "lastName": "Edgecombe",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1642845"
+  },
+  {
+    "id": 1630162,
+    "firstName": "Anthony",
+    "lastName": "Edwards",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1630162"
+  },
+  {
+    "id": 1642348,
+    "firstName": "Justin",
+    "lastName": "Edwards",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1642348"
+  },
+  {
+    "id": 1631165,
+    "firstName": "Keon",
+    "lastName": "Ellis",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1631165"
+  },
+  {
+    "id": 203954,
+    "firstName": "Joel",
+    "lastName": "Embiid",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=203954"
+  },
+  {
+    "id": 1642855,
+    "firstName": "Noa",
+    "lastName": "Essengue",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1642855"
+  },
+  {
+    "id": 1630623,
+    "firstName": "Tyson",
+    "lastName": "Etienne",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1630623"
+  },
+  {
+    "id": 1629234,
+    "firstName": "Drew",
+    "lastName": "Eubanks",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1629234"
+  },
+  {
+    "id": 1641787,
+    "firstName": "Tosan",
+    "lastName": "Evbuomwan",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1641787"
+  },
+  {
+    "id": 203957,
+    "firstName": "Dant\u00e9",
+    "lastName": "Exum",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=203957"
+  },
+  {
+    "id": 1642847,
+    "firstName": "Jeremiah",
+    "lastName": "Fears",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1642847"
+  },
+  {
+    "id": 1642271,
+    "firstName": "Kyle",
+    "lastName": "Filipowski",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1642271"
+  },
+  {
+    "id": 1627827,
+    "firstName": "Dorian",
+    "lastName": "Finney-Smith",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1627827"
+  },
+  {
+    "id": 1642843,
+    "firstName": "Cooper",
+    "lastName": "Flagg",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1642843"
+  },
+  {
+    "id": 1642853,
+    "firstName": "Rasheer",
+    "lastName": "Fleming",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1642853"
+  },
+  {
+    "id": 1642280,
+    "firstName": "Trentyn",
+    "lastName": "Flowers",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1642280"
+  },
+  {
+    "id": 1631323,
+    "firstName": "Simone",
+    "lastName": "Fontecchio",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1631323"
+  },
+  {
+    "id": 1628368,
+    "firstName": "De'Aaron",
+    "lastName": "Fox",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1628368"
+  },
+  {
+    "id": 1642402,
+    "firstName": "Enrique",
+    "lastName": "Freeman",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1642402"
+  },
+  {
+    "id": 1642277,
+    "firstName": "Johnny",
+    "lastName": "Furphy",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1642277"
+  },
+  {
+    "id": 1629655,
+    "firstName": "Daniel",
+    "lastName": "Gafford",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1629655"
+  },
+  {
+    "id": 1642066,
+    "firstName": "Myron",
+    "lastName": "Gardner",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1642066"
+  },
+  {
+    "id": 1629636,
+    "firstName": "Darius",
+    "lastName": "Garland",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1629636"
+  },
+  {
+    "id": 1630568,
+    "firstName": "Luka",
+    "lastName": "Garza",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1630568"
+  },
+  {
+    "id": 1641718,
+    "firstName": "Keyonte",
+    "lastName": "George",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1641718"
+  },
+  {
+    "id": 1642273,
+    "firstName": "Kyshawn",
+    "lastName": "George",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642273"
+  },
+  {
+    "id": 202331,
+    "firstName": "Paul",
+    "lastName": "George",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=202331"
+  },
+  {
+    "id": 1630581,
+    "firstName": "Josh",
+    "lastName": "Giddey",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1630581"
+  },
+  {
+    "id": 1628983,
+    "firstName": "Shai",
+    "lastName": "Gilgeous-Alexander",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1628983"
+  },
+  {
+    "id": 1630264,
+    "firstName": "Anthony",
+    "lastName": "Gill",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1630264"
+  },
+  {
+    "id": 1631221,
+    "firstName": "Collin",
+    "lastName": "Gillespie",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1631221"
+  },
+  {
+    "id": 203497,
+    "firstName": "Rudy",
+    "lastName": "Gobert",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=203497"
+  },
+  {
+    "id": 1642884,
+    "firstName": "Vladislav",
+    "lastName": "Goldin",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1642884"
+  },
+  {
+    "id": 1642864,
+    "firstName": "Hugo",
+    "lastName": "Gonz\u00e1lez",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1642864"
+  },
+  {
+    "id": 1630692,
+    "firstName": "Jordan",
+    "lastName": "Goodwin",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1630692"
+  },
+  {
+    "id": 203932,
+    "firstName": "Aaron",
+    "lastName": "Gordon",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=203932"
+  },
+  {
+    "id": 201569,
+    "firstName": "Eric",
+    "lastName": "Gordon",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=201569"
+  },
+  {
+    "id": 203924,
+    "firstName": "Jerami",
+    "lastName": "Grant",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=203924"
+  },
+  {
+    "id": 1631260,
+    "firstName": "AJ",
+    "lastName": "Green",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1631260"
+  },
+  {
+    "id": 203110,
+    "firstName": "Draymond",
+    "lastName": "Green",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=203110"
+  },
+  {
+    "id": 1630224,
+    "firstName": "Jalen",
+    "lastName": "Green",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1630224"
+  },
+  {
+    "id": 1629750,
+    "firstName": "Javonte",
+    "lastName": "Green",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1629750"
+  },
+  {
+    "id": 201145,
+    "firstName": "Jeff",
+    "lastName": "Green",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=201145"
+  },
+  {
+    "id": 1630182,
+    "firstName": "Josh",
+    "lastName": "Green",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1630182"
+  },
+  {
+    "id": 1629656,
+    "firstName": "Quentin",
+    "lastName": "Grimes",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1629656"
+  },
+  {
+    "id": 1631243,
+    "firstName": "Mouhamed",
+    "lastName": "Gueye",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1631243"
+  },
+  {
+    "id": 1629060,
+    "firstName": "Rui",
+    "lastName": "Hachimura",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1629060"
+  },
+  {
+    "id": 1630169,
+    "firstName": "Tyrese",
+    "lastName": "Haliburton",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630169"
+  },
+  {
+    "id": 1641790,
+    "firstName": "PJ",
+    "lastName": "Hall",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1641790"
+  },
+  {
+    "id": 203501,
+    "firstName": "Tim",
+    "lastName": "Hardaway Jr.",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=203501"
+  },
+  {
+    "id": 201935,
+    "firstName": "James",
+    "lastName": "Harden",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=201935"
+  },
+  {
+    "id": 1630702,
+    "firstName": "Jaden",
+    "lastName": "Hardy",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1630702"
+  },
+  {
+    "id": 1641989,
+    "firstName": "Elijah",
+    "lastName": "Harkless",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1641989"
+  },
+  {
+    "id": 1642844,
+    "firstName": "Dylan",
+    "lastName": "Harper",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1642844"
+  },
+  {
+    "id": 1631199,
+    "firstName": "Ron",
+    "lastName": "Harper Jr.",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1631199"
+  },
+  {
+    "id": 203914,
+    "firstName": "Gary",
+    "lastName": "Harris",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=203914"
+  },
+  {
+    "id": 202699,
+    "firstName": "Tobias",
+    "lastName": "Harris",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=202699"
+  },
+  {
+    "id": 1628404,
+    "firstName": "Josh",
+    "lastName": "Hart",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1628404"
+  },
+  {
+    "id": 1628392,
+    "firstName": "Isaiah",
+    "lastName": "Hartenstein",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1628392"
+  },
+  {
+    "id": 1630573,
+    "firstName": "Sam",
+    "lastName": "Hauser",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1630573"
+  },
+  {
+    "id": 1641722,
+    "firstName": "Jordan",
+    "lastName": "Hawkins",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1641722"
+  },
+  {
+    "id": 1629637,
+    "firstName": "Jaxson",
+    "lastName": "Hayes",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1629637"
+  },
+  {
+    "id": 1628502,
+    "firstName": "Nigel",
+    "lastName": "Hayes-Davis",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1628502"
+  },
+  {
+    "id": 1630703,
+    "firstName": "Scoot",
+    "lastName": "Henderson",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1630703"
+  },
+  {
+    "id": 1641707,
+    "firstName": "Taylor",
+    "lastName": "Hendricks",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1641707"
+  },
+  {
+    "id": 1642935,
+    "firstName": "Chucky",
+    "lastName": "Hepburn",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642935"
+  },
+  {
+    "id": 1629639,
+    "firstName": "Tyler",
+    "lastName": "Herro",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1629639"
+  },
+  {
+    "id": 1627741,
+    "firstName": "Buddy",
+    "lastName": "Hield",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1627741"
+  },
+  {
+    "id": 1629312,
+    "firstName": "Haywood",
+    "lastName": "Highsmith",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1629312"
+  },
+  {
+    "id": 1628988,
+    "firstName": "Aaron",
+    "lastName": "Holiday",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1628988"
+  },
+  {
+    "id": 201950,
+    "firstName": "Jrue",
+    "lastName": "Holiday",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=201950"
+  },
+  {
+    "id": 1641842,
+    "firstName": "Ronald",
+    "lastName": "Holland II",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1641842"
+  },
+  {
+    "id": 1641747,
+    "firstName": "DaRon",
+    "lastName": "Holmes II",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1641747"
+  },
+  {
+    "id": 1631096,
+    "firstName": "Chet",
+    "lastName": "Holmgren",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1631096"
+  },
+  {
+    "id": 201143,
+    "firstName": "Al",
+    "lastName": "Horford",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=201143"
+  },
+  {
+    "id": 1631216,
+    "firstName": "Caleb",
+    "lastName": "Houstan",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1631216"
+  },
+  {
+    "id": 1641724,
+    "firstName": "Jett",
+    "lastName": "Howard",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1641724"
+  },
+  {
+    "id": 1628989,
+    "firstName": "Kevin",
+    "lastName": "Huerter",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1628989"
+  },
+  {
+    "id": 1630643,
+    "firstName": "Jay",
+    "lastName": "Huff",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630643"
+  },
+  {
+    "id": 1630574,
+    "firstName": "Ariel",
+    "lastName": "Hukporti",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1630574"
+  },
+  {
+    "id": 1629631,
+    "firstName": "De'Andre",
+    "lastName": "Hunter",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1629631"
+  },
+  {
+    "id": 1630538,
+    "firstName": "Bones",
+    "lastName": "Hyland",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1630538"
+  },
+  {
+    "id": 1642345,
+    "firstName": "Oso",
+    "lastName": "Ighodaro",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1642345"
+  },
+  {
+    "id": 204060,
+    "firstName": "Joe",
+    "lastName": "Ingles",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=204060"
+  },
+  {
+    "id": 1627742,
+    "firstName": "Brandon",
+    "lastName": "Ingram",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1627742"
+  },
+  {
+    "id": 1631127,
+    "firstName": "Harrison",
+    "lastName": "Ingram",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1631127"
+  },
+  {
+    "id": 202681,
+    "firstName": "Kyrie",
+    "lastName": "Irving",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=202681"
+  },
+  {
+    "id": 1628371,
+    "firstName": "Jonathan",
+    "lastName": "Isaac",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1628371"
+  },
+  {
+    "id": 1631093,
+    "firstName": "Jaden",
+    "lastName": "Ivey",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1631093"
+  },
+  {
+    "id": 1641713,
+    "firstName": "GG",
+    "lastName": "Jackson",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1641713"
+  },
+  {
+    "id": 1630543,
+    "firstName": "Isaiah",
+    "lastName": "Jackson",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630543"
+  },
+  {
+    "id": 1631245,
+    "firstName": "Quenton",
+    "lastName": "Jackson",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1631245"
+  },
+  {
+    "id": 1641748,
+    "firstName": "Andre",
+    "lastName": "Jackson Jr.",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1641748"
+  },
+  {
+    "id": 1628991,
+    "firstName": "Jaren",
+    "lastName": "Jackson Jr.",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1628991"
+  },
+  {
+    "id": 1631218,
+    "firstName": "Trayce",
+    "lastName": "Jackson-Davis",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1631218"
+  },
+  {
+    "id": 1642857,
+    "firstName": "Kasparas",
+    "lastName": "Jaku\u010dionis",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1642857"
+  },
+  {
+    "id": 1642355,
+    "firstName": "Bronny",
+    "lastName": "James",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1642355"
+  },
+  {
+    "id": 2544,
+    "firstName": "LeBron",
+    "lastName": "James",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=2544"
+  },
+  {
+    "id": 1642883,
+    "firstName": "Sion",
+    "lastName": "James",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1642883"
+  },
+  {
+    "id": 1631170,
+    "firstName": "Jaime",
+    "lastName": "Jaquez Jr.",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1631170"
+  },
+  {
+    "id": 1641998,
+    "firstName": "Trey",
+    "lastName": "Jemison III",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1641998"
+  },
+  {
+    "id": 1642450,
+    "firstName": "Daniss",
+    "lastName": "Jenkins",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1642450"
+  },
+  {
+    "id": 1629660,
+    "firstName": "Ty",
+    "lastName": "Jerome",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1629660"
+  },
+  {
+    "id": 1630198,
+    "firstName": "Isaiah",
+    "lastName": "Joe",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1630198"
+  },
+  {
+    "id": 1642358,
+    "firstName": "AJ",
+    "lastName": "Johnson",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642358"
+  },
+  {
+    "id": 1629661,
+    "firstName": "Cameron",
+    "lastName": "Johnson",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1629661"
+  },
+  {
+    "id": 1643052,
+    "firstName": "Chaney",
+    "lastName": "Johnson",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1643052"
+  },
+  {
+    "id": 1630552,
+    "firstName": "Jalen",
+    "lastName": "Johnson",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1630552"
+  },
+  {
+    "id": 1629640,
+    "firstName": "Keldon",
+    "lastName": "Johnson",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1629640"
+  },
+  {
+    "id": 1642352,
+    "firstName": "Keshad",
+    "lastName": "Johnson",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1642352"
+  },
+  {
+    "id": 1642848,
+    "firstName": "Tre",
+    "lastName": "Johnson",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642848"
+  },
+  {
+    "id": 203999,
+    "firstName": "Nikola",
+    "lastName": "Joki\u0107",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=203999"
+  },
+  {
+    "id": 1641732,
+    "firstName": "Colby",
+    "lastName": "Jones",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1641732"
+  },
+  {
+    "id": 1642938,
+    "firstName": "Curtis",
+    "lastName": "Jones",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1642938"
+  },
+  {
+    "id": 1630529,
+    "firstName": "Herbert",
+    "lastName": "Jones",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1630529"
+  },
+  {
+    "id": 1642403,
+    "firstName": "Isaac",
+    "lastName": "Jones",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1642403"
+  },
+  {
+    "id": 1642880,
+    "firstName": "Kam",
+    "lastName": "Jones",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1642880"
+  },
+  {
+    "id": 1642461,
+    "firstName": "Spencer",
+    "lastName": "Jones",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1642461"
+  },
+  {
+    "id": 1630200,
+    "firstName": "Tre",
+    "lastName": "Jones",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1630200"
+  },
+  {
+    "id": 1626145,
+    "firstName": "Tyus",
+    "lastName": "Jones",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1626145"
+  },
+  {
+    "id": 1642357,
+    "firstName": "David",
+    "lastName": "Jones Garcia",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1642357"
+  },
+  {
+    "id": 1627884,
+    "firstName": "Derrick",
+    "lastName": "Jones Jr.",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1627884"
+  },
+  {
+    "id": 201599,
+    "firstName": "DeAndre",
+    "lastName": "Jordan",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=201599"
+  },
+  {
+    "id": 1631107,
+    "firstName": "Nikola",
+    "lastName": "Jovi\u0107",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1631107"
+  },
+  {
+    "id": 1630548,
+    "firstName": "Johnny",
+    "lastName": "Juzang",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1630548"
+  },
+  {
+    "id": 1641750,
+    "firstName": "Ryan",
+    "lastName": "Kalkbrenner",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1641750"
+  },
+  {
+    "id": 1642530,
+    "firstName": "Yuki",
+    "lastName": "Kawamura",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1642530"
+  },
+  {
+    "id": 1642939,
+    "firstName": "Miles",
+    "lastName": "Kelly",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1642939"
+  },
+  {
+    "id": 1628379,
+    "firstName": "Luke",
+    "lastName": "Kennard",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1628379"
+  },
+  {
+    "id": 1631117,
+    "firstName": "Walker",
+    "lastName": "Kessler",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1631117"
+  },
+  {
+    "id": 1630557,
+    "firstName": "Corey",
+    "lastName": "Kispert",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1630557"
+  },
+  {
+    "id": 1628467,
+    "firstName": "Maxi",
+    "lastName": "Kleber",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1628467"
+  },
+  {
+    "id": 1641752,
+    "firstName": "Bobi",
+    "lastName": "Klintman",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1641752"
+  },
+  {
+    "id": 1642261,
+    "firstName": "Dalton",
+    "lastName": "Knecht",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1642261"
+  },
+  {
+    "id": 1642851,
+    "firstName": "Kon",
+    "lastName": "Knueppel",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1642851"
+  },
+  {
+    "id": 1642278,
+    "firstName": "Tyler",
+    "lastName": "Kolek",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1642278"
+  },
+  {
+    "id": 1631132,
+    "firstName": "Christian",
+    "lastName": "Koloko",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1631132"
+  },
+  {
+    "id": 1629723,
+    "firstName": "John",
+    "lastName": "Konchar",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1629723"
+  },
+  {
+    "id": 1628436,
+    "firstName": "Luke",
+    "lastName": "Kornet",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1628436"
+  },
+  {
+    "id": 1630249,
+    "firstName": "V\u00edt",
+    "lastName": "Krej\u010d\u00ed",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1630249"
+  },
+  {
+    "id": 1630228,
+    "firstName": "Jonathan",
+    "lastName": "Kuminga",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1630228"
+  },
+  {
+    "id": 1628398,
+    "firstName": "Kyle",
+    "lastName": "Kuzma",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1628398"
+  },
+  {
+    "id": 1629111,
+    "firstName": "Jock",
+    "lastName": "Landale",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1629111"
+  },
+  {
+    "id": 1642404,
+    "firstName": "Chaz",
+    "lastName": "Lanier",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1642404"
+  },
+  {
+    "id": 1631222,
+    "firstName": "Jake",
+    "lastName": "LaRavia",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1631222"
+  },
+  {
+    "id": 1641796,
+    "firstName": "Pelle",
+    "lastName": "Larsson",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1641796"
+  },
+  {
+    "id": 203897,
+    "firstName": "Zach",
+    "lastName": "LaVine",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=203897"
+  },
+  {
+    "id": 1630639,
+    "firstName": "A.J.",
+    "lastName": "Lawson",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1630639"
+  },
+  {
+    "id": 202695,
+    "firstName": "Kawhi",
+    "lastName": "Leonard",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=202695"
+  },
+  {
+    "id": 1642502,
+    "firstName": "Malevy",
+    "lastName": "Leons",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1642502"
+  },
+  {
+    "id": 1627747,
+    "firstName": "Caris",
+    "lastName": "LeVert",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1627747"
+  },
+  {
+    "id": 1630604,
+    "firstName": "E.J.",
+    "lastName": "Liddell",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1630604"
+  },
+  {
+    "id": 203081,
+    "firstName": "Damian",
+    "lastName": "Lillard",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=203081"
+  },
+  {
+    "id": 1641726,
+    "firstName": "Dereck",
+    "lastName": "Lively II",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1641726"
+  },
+  {
+    "id": 1630587,
+    "firstName": "Isaiah",
+    "lastName": "Livers",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1630587"
+  },
+  {
+    "id": 1641753,
+    "firstName": "Chris",
+    "lastName": "Livingston",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1641753"
+  },
+  {
+    "id": 1626172,
+    "firstName": "Kevon",
+    "lastName": "Looney",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1626172"
+  },
+  {
+    "id": 201572,
+    "firstName": "Brook",
+    "lastName": "Lopez",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=201572"
+  },
+  {
+    "id": 1631126,
+    "firstName": "Caleb",
+    "lastName": "Love",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1631126"
+  },
+  {
+    "id": 201567,
+    "firstName": "Kevin",
+    "lastName": "Love",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=201567"
+  },
+  {
+    "id": 200768,
+    "firstName": "Kyle",
+    "lastName": "Lowry",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=200768"
+  },
+  {
+    "id": 1642863,
+    "firstName": "Khaman",
+    "lastName": "Maluach",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1642863"
+  },
+  {
+    "id": 1630572,
+    "firstName": "Sandro",
+    "lastName": "Mamukelashvili",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1630572"
+  },
+  {
+    "id": 1629611,
+    "firstName": "Terance",
+    "lastName": "Mann",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1629611"
+  },
+  {
+    "id": 1630544,
+    "firstName": "Tre",
+    "lastName": "Mann",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1630544"
+  },
+  {
+    "id": 1643024,
+    "firstName": "Chris",
+    "lastName": "Ma\u00f1on",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1643024"
+  },
+  {
+    "id": 1628374,
+    "firstName": "Lauri",
+    "lastName": "Markkanen",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1628374"
+  },
+  {
+    "id": 1630230,
+    "firstName": "Naji",
+    "lastName": "Marshall",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1630230"
+  },
+  {
+    "id": 1642918,
+    "firstName": "Alijah",
+    "lastName": "Martin",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642918"
+  },
+  {
+    "id": 1628997,
+    "firstName": "Caleb",
+    "lastName": "Martin",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1628997"
+  },
+  {
+    "id": 1628998,
+    "firstName": "Cody",
+    "lastName": "Martin",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1628998"
+  },
+  {
+    "id": 1631213,
+    "firstName": "Tyrese",
+    "lastName": "Martin",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1631213"
+  },
+  {
+    "id": 1642942,
+    "firstName": "Jahmai",
+    "lastName": "Mashack",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1642942"
+  },
+  {
+    "id": 1629726,
+    "firstName": "Garrison",
+    "lastName": "Mathews",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1629726"
+  },
+  {
+    "id": 1631097,
+    "firstName": "Bennedict",
+    "lastName": "Mathurin",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1631097"
+  },
+  {
+    "id": 1631255,
+    "firstName": "Karlo",
+    "lastName": "Matkovi\u0107",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1631255"
+  },
+  {
+    "id": 1630178,
+    "firstName": "Tyrese",
+    "lastName": "Maxey",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1630178"
+  },
+  {
+    "id": 1630540,
+    "firstName": "Miles",
+    "lastName": "McBride",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1630540"
+  },
+  {
+    "id": 1642272,
+    "firstName": "Jared",
+    "lastName": "McCain",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1642272"
+  },
+  {
+    "id": 1630644,
+    "firstName": "Mac",
+    "lastName": "McClung",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1630644"
+  },
+  {
+    "id": 203468,
+    "firstName": "CJ",
+    "lastName": "McCollum",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=203468"
+  },
+  {
+    "id": 204456,
+    "firstName": "T.J.",
+    "lastName": "McConnell",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=204456"
+  },
+  {
+    "id": 1641755,
+    "firstName": "Kevin",
+    "lastName": "McCullar Jr.",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1641755"
+  },
+  {
+    "id": 1630183,
+    "firstName": "Jaden",
+    "lastName": "McDaniels",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1630183"
+  },
+  {
+    "id": 203926,
+    "firstName": "Doug",
+    "lastName": "McDermott",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=203926"
+  },
+  {
+    "id": 1631121,
+    "firstName": "Bryce",
+    "lastName": "McGowens",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1631121"
+  },
+  {
+    "id": 1629162,
+    "firstName": "Jordan",
+    "lastName": "McLaughlin",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1629162"
+  },
+  {
+    "id": 1642862,
+    "firstName": "Liam",
+    "lastName": "McNeeley",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1642862"
+  },
+  {
+    "id": 1629001,
+    "firstName": "De'Anthony",
+    "lastName": "Melton",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1629001"
+  },
+  {
+    "id": 1630241,
+    "firstName": "Sam",
+    "lastName": "Merrill",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1630241"
+  },
+  {
+    "id": 203114,
+    "firstName": "Khris",
+    "lastName": "Middleton",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=203114"
+  },
+  {
+    "id": 1641706,
+    "firstName": "Brandon",
+    "lastName": "Miller",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1641706"
+  },
+  {
+    "id": 1641801,
+    "firstName": "Emanuel",
+    "lastName": "Miller",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1641801"
+  },
+  {
+    "id": 1641757,
+    "firstName": "Jordan",
+    "lastName": "Miller",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1641757"
+  },
+  {
+    "id": 1631159,
+    "firstName": "Leonard",
+    "lastName": "Miller",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1631159"
+  },
+  {
+    "id": 1642434,
+    "firstName": "Riley",
+    "lastName": "Minix",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1642434"
+  },
+  {
+    "id": 1631169,
+    "firstName": "Josh",
+    "lastName": "Minott",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1631169"
+  },
+  {
+    "id": 1642274,
+    "firstName": "Yves",
+    "lastName": "Missi",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1642274"
+  },
+  {
+    "id": 1642349,
+    "firstName": "Ajay",
+    "lastName": "Mitchell",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1642349"
+  },
+  {
+    "id": 1630558,
+    "firstName": "Davion",
+    "lastName": "Mitchell",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1630558"
+  },
+  {
+    "id": 1628378,
+    "firstName": "Donovan",
+    "lastName": "Mitchell",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1628378"
+  },
+  {
+    "id": 1630596,
+    "firstName": "Evan",
+    "lastName": "Mobley",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1630596"
+  },
+  {
+    "id": 1642367,
+    "firstName": "Jonathan",
+    "lastName": "Mogbo",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642367"
+  },
+  {
+    "id": 1628370,
+    "firstName": "Malik",
+    "lastName": "Monk",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1628370"
+  },
+  {
+    "id": 1630541,
+    "firstName": "Moses",
+    "lastName": "Moody",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1630541"
+  },
+  {
+    "id": 1631111,
+    "firstName": "Wendell",
+    "lastName": "Moore Jr.",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1631111"
+  },
+  {
+    "id": 1629630,
+    "firstName": "Ja",
+    "lastName": "Morant",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1629630"
+  },
+  {
+    "id": 1628420,
+    "firstName": "Monte",
+    "lastName": "Morris",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1628420"
+  },
+  {
+    "id": 1630530,
+    "firstName": "Trey",
+    "lastName": "Murphy III",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1630530"
+  },
+  {
+    "id": 1627749,
+    "firstName": "Dejounte",
+    "lastName": "Murray",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1627749"
+  },
+  {
+    "id": 1627750,
+    "firstName": "Jamal",
+    "lastName": "Murray",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1627750"
+  },
+  {
+    "id": 1631099,
+    "firstName": "Keegan",
+    "lastName": "Murray",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1631099"
+  },
+  {
+    "id": 1631200,
+    "firstName": "Kris",
+    "lastName": "Murray",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1631200"
+  },
+  {
+    "id": 1642867,
+    "firstName": "Collin",
+    "lastName": "Murray-Boyles",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642867"
+  },
+  {
+    "id": 1629004,
+    "firstName": "Svi",
+    "lastName": "Mykhailiuk",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1629004"
+  },
+  {
+    "id": 1631250,
+    "firstName": "Pete",
+    "lastName": "Nance",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1631250"
+  },
+  {
+    "id": 1626204,
+    "firstName": "Larry",
+    "lastName": "Nance Jr.",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1626204"
+  },
+  {
+    "id": 1629614,
+    "firstName": "Andrew",
+    "lastName": "Nembhard",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1629614"
+  },
+  {
+    "id": 1642948,
+    "firstName": "Ryan",
+    "lastName": "Nembhard",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1642948"
+  },
+  {
+    "id": 1630174,
+    "firstName": "Aaron",
+    "lastName": "Nesmith",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630174"
+  },
+  {
+    "id": 1642854,
+    "firstName": "Asa",
+    "lastName": "Newell",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1642854"
+  },
+  {
+    "id": 1641803,
+    "firstName": "Tristen",
+    "lastName": "Newton",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1641803"
+  },
+  {
+    "id": 1627777,
+    "firstName": "Georges",
+    "lastName": "Niang",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1627777"
+  },
+  {
+    "id": 1642949,
+    "firstName": "Yanic Konan",
+    "lastName": "Niederh\u00e4user",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1642949"
+  },
+  {
+    "id": 1630192,
+    "firstName": "Zeke",
+    "lastName": "Nnaji",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1630192"
+  },
+  {
+    "id": 203994,
+    "firstName": "Jusuf",
+    "lastName": "Nurki\u0107",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=203994"
+  },
+  {
+    "id": 1629006,
+    "firstName": "Josh",
+    "lastName": "Okogie",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1629006"
+  },
+  {
+    "id": 1630168,
+    "firstName": "Onyeka",
+    "lastName": "Okongwu",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1630168"
+  },
+  {
+    "id": 1630171,
+    "firstName": "Isaac",
+    "lastName": "Okoro",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1630171"
+  },
+  {
+    "id": 1642950,
+    "firstName": "Lachlan",
+    "lastName": "Olbrich",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1642950"
+  },
+  {
+    "id": 203482,
+    "firstName": "Kelly",
+    "lastName": "Olynyk",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=203482"
+  },
+  {
+    "id": 1626220,
+    "firstName": "Royce",
+    "lastName": "O'Neale",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1626220"
+  },
+  {
+    "id": 1626162,
+    "firstName": "Kelly",
+    "lastName": "Oubre Jr.",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1626162"
+  },
+  {
+    "id": 101108,
+    "firstName": "Chris",
+    "lastName": "Paul",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=101108"
+  },
+  {
+    "id": 1627780,
+    "firstName": "Gary",
+    "lastName": "Payton II",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1627780"
+  },
+  {
+    "id": 1642877,
+    "firstName": "Micah",
+    "lastName": "Peavy",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1642877"
+  },
+  {
+    "id": 1642869,
+    "firstName": "Noah",
+    "lastName": "Penda",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1642869"
+  },
+  {
+    "id": 1643007,
+    "firstName": "Taelon",
+    "lastName": "Peter",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1643007"
+  },
+  {
+    "id": 1641809,
+    "firstName": "Drew",
+    "lastName": "Peterson",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1641809"
+  },
+  {
+    "id": 1641763,
+    "firstName": "Julian",
+    "lastName": "Phillips",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1641763"
+  },
+  {
+    "id": 1629618,
+    "firstName": "Jalen",
+    "lastName": "Pickett",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1629618"
+  },
+  {
+    "id": 1630590,
+    "firstName": "Scotty",
+    "lastName": "Pippen Jr.",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1630590"
+  },
+  {
+    "id": 1631342,
+    "firstName": "Daeqwon",
+    "lastName": "Plowden",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1631342"
+  },
+  {
+    "id": 203486,
+    "firstName": "Mason",
+    "lastName": "Plumlee",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=203486"
+  },
+  {
+    "id": 1641764,
+    "firstName": "Brandin",
+    "lastName": "Podziemski",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1641764"
+  },
+  {
+    "id": 1627751,
+    "firstName": "Jakob",
+    "lastName": "Poeltl",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1627751"
+  },
+  {
+    "id": 1629673,
+    "firstName": "Jordan",
+    "lastName": "Poole",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1629673"
+  },
+  {
+    "id": 1641854,
+    "firstName": "Craig",
+    "lastName": "Porter Jr.",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1641854"
+  },
+  {
+    "id": 1629645,
+    "firstName": "Kevin",
+    "lastName": "Porter Jr.",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1629645"
+  },
+  {
+    "id": 1629008,
+    "firstName": "Michael",
+    "lastName": "Porter Jr.",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1629008"
+  },
+  {
+    "id": 1626171,
+    "firstName": "Bobby",
+    "lastName": "Portis",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1626171"
+  },
+  {
+    "id": 204001,
+    "firstName": "Kristaps",
+    "lastName": "Porzi\u0146\u0123is",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=204001"
+  },
+  {
+    "id": 1642366,
+    "firstName": "Quinten",
+    "lastName": "Post",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1642366"
+  },
+  {
+    "id": 1630695,
+    "firstName": "Micah",
+    "lastName": "Potter",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630695"
+  },
+  {
+    "id": 1642962,
+    "firstName": "Drake",
+    "lastName": "Powell",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1642962"
+  },
+  {
+    "id": 203939,
+    "firstName": "Dwight",
+    "lastName": "Powell",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=203939"
+  },
+  {
+    "id": 1626181,
+    "firstName": "Norman",
+    "lastName": "Powell",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1626181"
+  },
+  {
+    "id": 1627752,
+    "firstName": "Taurean",
+    "lastName": "Prince",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1627752"
+  },
+  {
+    "id": 1630202,
+    "firstName": "Payton",
+    "lastName": "Pritchard",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1630202"
+  },
+  {
+    "id": 1642878,
+    "firstName": "Tyrese",
+    "lastName": "Proctor",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1642878"
+  },
+  {
+    "id": 1641765,
+    "firstName": "Olivier-Maxence",
+    "lastName": "Prosper",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1641765"
+  },
+  {
+    "id": 1642852,
+    "firstName": "Derik",
+    "lastName": "Queen",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1642852"
+  },
+  {
+    "id": 1629674,
+    "firstName": "Neemias",
+    "lastName": "Queta",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1629674"
+  },
+  {
+    "id": 1630193,
+    "firstName": "Immanuel",
+    "lastName": "Quickley",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1630193"
+  },
+  {
+    "id": 203944,
+    "firstName": "Julius",
+    "lastName": "Randle",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=203944"
+  },
+  {
+    "id": 1642875,
+    "firstName": "Maxime",
+    "lastName": "Raynaud",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1642875"
+  },
+  {
+    "id": 1641871,
+    "firstName": "Duop",
+    "lastName": "Reath",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1641871"
+  },
+  {
+    "id": 1630559,
+    "firstName": "Austin",
+    "lastName": "Reaves",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1630559"
+  },
+  {
+    "id": 1630194,
+    "firstName": "Paul",
+    "lastName": "Reed",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1630194"
+  },
+  {
+    "id": 1641810,
+    "firstName": "Antonio",
+    "lastName": "Reeves",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1641810"
+  },
+  {
+    "id": 1629675,
+    "firstName": "Naz",
+    "lastName": "Reid",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1629675"
+  },
+  {
+    "id": 1642954,
+    "firstName": "Will",
+    "lastName": "Richard",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1642954"
+  },
+  {
+    "id": 1630208,
+    "firstName": "Nick",
+    "lastName": "Richards",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1630208"
+  },
+  {
+    "id": 1642859,
+    "firstName": "Jase",
+    "lastName": "Richardson",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1642859"
+  },
+  {
+    "id": 1642860,
+    "firstName": "Will",
+    "lastName": "Riley",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642860"
+  },
+  {
+    "id": 1642258,
+    "firstName": "Zaccharie",
+    "lastName": "Risacher",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1642258"
+  },
+  {
+    "id": 1629130,
+    "firstName": "Duncan",
+    "lastName": "Robinson",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1629130"
+  },
+  {
+    "id": 1629011,
+    "firstName": "Mitchell",
+    "lastName": "Robinson",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1629011"
+  },
+  {
+    "id": 1631115,
+    "firstName": "Orlando",
+    "lastName": "Robinson",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1631115"
+  },
+  {
+    "id": 1630526,
+    "firstName": "Jeremiah",
+    "lastName": "Robinson-Earl",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1630526"
+  },
+  {
+    "id": 1631157,
+    "firstName": "Ryan",
+    "lastName": "Rollins",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1631157"
+  },
+  {
+    "id": 1626179,
+    "firstName": "Terry",
+    "lastName": "Rozier",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1626179"
+  },
+  {
+    "id": 1641712,
+    "firstName": "Rayan",
+    "lastName": "Rupert",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1641712"
+  },
+  {
+    "id": 1626156,
+    "firstName": "D'Angelo",
+    "lastName": "Russell",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1626156"
+  },
+  {
+    "id": 1627734,
+    "firstName": "Domantas",
+    "lastName": "Sabonis",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1627734"
+  },
+  {
+    "id": 1642275,
+    "firstName": "Tidjane",
+    "lastName": "Sala\u00fcn",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1642275"
+  },
+  {
+    "id": 1642282,
+    "firstName": "Hunter",
+    "lastName": "Sallis",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1642282"
+  },
+  {
+    "id": 1642920,
+    "firstName": "Kobe",
+    "lastName": "Sanders",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1642920"
+  },
+  {
+    "id": 1630611,
+    "firstName": "Gui",
+    "lastName": "Santos",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1630611"
+  },
+  {
+    "id": 1642879,
+    "firstName": "Ben",
+    "lastName": "Saraf",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1642879"
+  },
+  {
+    "id": 203967,
+    "firstName": "Dario",
+    "lastName": "\u0160ari\u0107",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=203967"
+  },
+  {
+    "id": 1642259,
+    "firstName": "Alex",
+    "lastName": "Sarr",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642259"
+  },
+  {
+    "id": 1631204,
+    "firstName": "Marcus",
+    "lastName": "Sasser",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1631204"
+  },
+  {
+    "id": 1631248,
+    "firstName": "Baylor",
+    "lastName": "Scheierman",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1631248"
+  },
+  {
+    "id": 203471,
+    "firstName": "Dennis",
+    "lastName": "Schr\u00f6der",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=203471"
+  },
+  {
+    "id": 1641813,
+    "firstName": "Mark",
+    "lastName": "Sears",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1641813"
+  },
+  {
+    "id": 1630578,
+    "firstName": "Alperen",
+    "lastName": "Sengun",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1630578"
+  },
+  {
+    "id": 1641729,
+    "firstName": "Brice",
+    "lastName": "Sensabaugh",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1641729"
+  },
+  {
+    "id": 1629012,
+    "firstName": "Collin",
+    "lastName": "Sexton",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1629012"
+  },
+  {
+    "id": 1629013,
+    "firstName": "Landry",
+    "lastName": "Shamet",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1629013"
+  },
+  {
+    "id": 1630545,
+    "firstName": "Terrence",
+    "lastName": "Shannon Jr.",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1630545"
+  },
+  {
+    "id": 1630549,
+    "firstName": "Day'Ron",
+    "lastName": "Sharpe",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1630549"
+  },
+  {
+    "id": 1631101,
+    "firstName": "Shaedon",
+    "lastName": "Sharpe",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1631101"
+  },
+  {
+    "id": 1642347,
+    "firstName": "Jamal",
+    "lastName": "Shead",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642347"
+  },
+  {
+    "id": 1641767,
+    "firstName": "Ben",
+    "lastName": "Sheppard",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1641767"
+  },
+  {
+    "id": 1642263,
+    "firstName": "Reed",
+    "lastName": "Sheppard",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1642263"
+  },
+  {
+    "id": 1642917,
+    "firstName": "Max",
+    "lastName": "Shulga",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1642917"
+  },
+  {
+    "id": 1627783,
+    "firstName": "Pascal",
+    "lastName": "Siakam",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1627783"
+  },
+  {
+    "id": 1629014,
+    "firstName": "Anfernee",
+    "lastName": "Simons",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1629014"
+  },
+  {
+    "id": 1642354,
+    "firstName": "KJ",
+    "lastName": "Simpson",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1642354"
+  },
+  {
+    "id": 1630579,
+    "firstName": "Jericho",
+    "lastName": "Sims",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1630579"
+  },
+  {
+    "id": 1642914,
+    "firstName": "Javon",
+    "lastName": "Small",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1642914"
+  },
+  {
+    "id": 203935,
+    "firstName": "Marcus",
+    "lastName": "Smart",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=203935"
+  },
+  {
+    "id": 1630696,
+    "firstName": "Dru",
+    "lastName": "Smith",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1630696"
+  },
+  {
+    "id": 1630188,
+    "firstName": "Jalen",
+    "lastName": "Smith",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1630188"
+  },
+  {
+    "id": 1642449,
+    "firstName": "Tolu",
+    "lastName": "Smith",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1642449"
+  },
+  {
+    "id": 1631095,
+    "firstName": "Jabari",
+    "lastName": "Smith Jr.",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1631095"
+  },
+  {
+    "id": 1641733,
+    "firstName": "Nick",
+    "lastName": "Smith Jr.",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1641733"
+  },
+  {
+    "id": 1631110,
+    "firstName": "Jeremy",
+    "lastName": "Sochan",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1631110"
+  },
+  {
+    "id": 1642850,
+    "firstName": "Thomas",
+    "lastName": "Sorber",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1642850"
+  },
+  {
+    "id": 1642285,
+    "firstName": "Cam",
+    "lastName": "Spencer",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1642285"
+  },
+  {
+    "id": 1630311,
+    "firstName": "Pat",
+    "lastName": "Spencer",
+    "team": "GSW",
+    "headshotUrl": "/proxy_image?id=1630311"
+  },
+  {
+    "id": 1641815,
+    "firstName": "Isaiah",
+    "lastName": "Stevens",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=1641815"
+  },
+  {
+    "id": 1630191,
+    "firstName": "Isaiah",
+    "lastName": "Stewart",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1630191"
+  },
+  {
+    "id": 1631124,
+    "firstName": "Julian",
+    "lastName": "Strawther",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1631124"
+  },
+  {
+    "id": 1629622,
+    "firstName": "Max",
+    "lastName": "Strus",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1629622"
+  },
+  {
+    "id": 1630591,
+    "firstName": "Jalen",
+    "lastName": "Suggs",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1630591"
+  },
+  {
+    "id": 1630256,
+    "firstName": "Jae'Sean",
+    "lastName": "Tate",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1630256"
+  },
+  {
+    "id": 1628369,
+    "firstName": "Jayson",
+    "lastName": "Tatum",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1628369"
+  },
+  {
+    "id": 1643141,
+    "firstName": "Jahmyl",
+    "lastName": "Telfort",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1643141"
+  },
+  {
+    "id": 202066,
+    "firstName": "Garrett",
+    "lastName": "Temple",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=202066"
+  },
+  {
+    "id": 1631207,
+    "firstName": "Dalen",
+    "lastName": "Terry",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1631207"
+  },
+  {
+    "id": 1642876,
+    "firstName": "Adou",
+    "lastName": "Thiero",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1642876"
+  },
+  {
+    "id": 1630560,
+    "firstName": "Cam",
+    "lastName": "Thomas",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1630560"
+  },
+  {
+    "id": 1641708,
+    "firstName": "Amen",
+    "lastName": "Thompson",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1641708"
+  },
+  {
+    "id": 1641709,
+    "firstName": "Ausar",
+    "lastName": "Thompson",
+    "team": "DET",
+    "headshotUrl": "/proxy_image?id=1641709"
+  },
+  {
+    "id": 1630679,
+    "firstName": "Ethan",
+    "lastName": "Thompson",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630679"
+  },
+  {
+    "id": 202691,
+    "firstName": "Klay",
+    "lastName": "Thompson",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=202691"
+  },
+  {
+    "id": 1629680,
+    "firstName": "Matisse",
+    "lastName": "Thybulle",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1629680"
+  },
+  {
+    "id": 1630214,
+    "firstName": "Xavier",
+    "lastName": "Tillman",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1630214"
+  },
+  {
+    "id": 1631166,
+    "firstName": "Drew",
+    "lastName": "Timme",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1631166"
+  },
+  {
+    "id": 1641772,
+    "firstName": "Nae'Qwan",
+    "lastName": "Tomlin",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1641772"
+  },
+  {
+    "id": 1642910,
+    "firstName": "John",
+    "lastName": "Tonje",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1642910"
+  },
+  {
+    "id": 1642260,
+    "firstName": "Nikola",
+    "lastName": "Topi\u0107",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1642260"
+  },
+  {
+    "id": 1631210,
+    "firstName": "Jacob",
+    "lastName": "Toppin",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1631210"
+  },
+  {
+    "id": 1630167,
+    "firstName": "Obi",
+    "lastName": "Toppin",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1630167"
+  },
+  {
+    "id": 1626157,
+    "firstName": "Karl-Anthony",
+    "lastName": "Towns",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1626157"
+  },
+  {
+    "id": 1642849,
+    "firstName": "Nolan",
+    "lastName": "Traore",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1642849"
+  },
+  {
+    "id": 1631247,
+    "firstName": "Luke",
+    "lastName": "Travers",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1631247"
+  },
+  {
+    "id": 1629018,
+    "firstName": "Gary",
+    "lastName": "Trent Jr.",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1629018"
+  },
+  {
+    "id": 1631131,
+    "firstName": "Oscar",
+    "lastName": "Tshiebwe",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1631131"
+  },
+  {
+    "id": 1626167,
+    "firstName": "Myles",
+    "lastName": "Turner",
+    "team": "MIL",
+    "headshotUrl": "/proxy_image?id=1626167"
+  },
+  {
+    "id": 1641816,
+    "firstName": "Hunter",
+    "lastName": "Tyson",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1641816"
+  },
+  {
+    "id": 1642281,
+    "firstName": "Jaylon",
+    "lastName": "Tyson",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1642281"
+  },
+  {
+    "id": 1630649,
+    "firstName": "Stanley",
+    "lastName": "Umude",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1630649"
+  },
+  {
+    "id": 202685,
+    "firstName": "Jonas",
+    "lastName": "Valan\u010di\u016bnas",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=202685"
+  },
+  {
+    "id": 1629020,
+    "firstName": "Jarred",
+    "lastName": "Vanderbilt",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1629020"
+  },
+  {
+    "id": 1627832,
+    "firstName": "Fred",
+    "lastName": "VanVleet",
+    "team": "HOU",
+    "headshotUrl": "/proxy_image?id=1627832"
+  },
+  {
+    "id": 1630170,
+    "firstName": "Devin",
+    "lastName": "Vassell",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1630170"
+  },
+  {
+    "id": 1629216,
+    "firstName": "Gabe",
+    "lastName": "Vincent",
+    "team": "LAL",
+    "headshotUrl": "/proxy_image?id=1629216"
+  },
+  {
+    "id": 202696,
+    "firstName": "Nikola",
+    "lastName": "Vu\u010devi\u0107",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=202696"
+  },
+  {
+    "id": 1641774,
+    "firstName": "Tristan",
+    "lastName": "Vukcevic",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1641774"
+  },
+  {
+    "id": 1629731,
+    "firstName": "Dean",
+    "lastName": "Wade",
+    "team": "CLE",
+    "headshotUrl": "/proxy_image?id=1629731"
+  },
+  {
+    "id": 1630532,
+    "firstName": "Franz",
+    "lastName": "Wagner",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1630532"
+  },
+  {
+    "id": 1629021,
+    "firstName": "Moritz",
+    "lastName": "Wagner",
+    "team": "ORL",
+    "headshotUrl": "/proxy_image?id=1629021"
+  },
+  {
+    "id": 1631133,
+    "firstName": "Jabari",
+    "lastName": "Walker",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1631133"
+  },
+  {
+    "id": 1641716,
+    "firstName": "Jarace",
+    "lastName": "Walker",
+    "team": "IND",
+    "headshotUrl": "/proxy_image?id=1641716"
+  },
+  {
+    "id": 1641717,
+    "firstName": "Cason",
+    "lastName": "Wallace",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1641717"
+  },
+  {
+    "id": 1630811,
+    "firstName": "Keaton",
+    "lastName": "Wallace",
+    "team": "ATL",
+    "headshotUrl": "/proxy_image?id=1630811"
+  },
+  {
+    "id": 1641775,
+    "firstName": "Jordan",
+    "lastName": "Walsh",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1641775"
+  },
+  {
+    "id": 1642266,
+    "firstName": "Ja'Kobe",
+    "lastName": "Walter",
+    "team": "TOR",
+    "headshotUrl": "/proxy_image?id=1642266"
+  },
+  {
+    "id": 1642276,
+    "firstName": "Kel'el",
+    "lastName": "Ware",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1642276"
+  },
+  {
+    "id": 1629023,
+    "firstName": "P.J.",
+    "lastName": "Washington",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1629023"
+  },
+  {
+    "id": 1631102,
+    "firstName": "TyTy",
+    "lastName": "Washington Jr.",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1631102"
+  },
+  {
+    "id": 1630322,
+    "firstName": "Lindy",
+    "lastName": "Waters III",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1630322"
+  },
+  {
+    "id": 1630570,
+    "firstName": "Trendon",
+    "lastName": "Watford",
+    "team": "PHI",
+    "headshotUrl": "/proxy_image?id=1630570"
+  },
+  {
+    "id": 1642364,
+    "firstName": "Jamir",
+    "lastName": "Watkins",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1642364"
+  },
+  {
+    "id": 1631212,
+    "firstName": "Peyton",
+    "lastName": "Watson",
+    "team": "DEN",
+    "headshotUrl": "/proxy_image?id=1631212"
+  },
+  {
+    "id": 1642377,
+    "firstName": "Jaylen",
+    "lastName": "Wells",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1642377"
+  },
+  {
+    "id": 1641705,
+    "firstName": "Victor",
+    "lastName": "Wembanyama",
+    "team": "SAS",
+    "headshotUrl": "/proxy_image?id=1641705"
+  },
+  {
+    "id": 1631104,
+    "firstName": "Blake",
+    "lastName": "Wesley",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1631104"
+  },
+  {
+    "id": 201566,
+    "firstName": "Russell",
+    "lastName": "Westbrook",
+    "team": "SAC",
+    "headshotUrl": "/proxy_image?id=201566"
+  },
+  {
+    "id": 1629632,
+    "firstName": "Coby",
+    "lastName": "White",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1629632"
+  },
+  {
+    "id": 1628401,
+    "firstName": "Derrick",
+    "lastName": "White",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1628401"
+  },
+  {
+    "id": 1641715,
+    "firstName": "Cam",
+    "lastName": "Whitmore",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1641715"
+  },
+  {
+    "id": 1630598,
+    "firstName": "Aaron",
+    "lastName": "Wiggins",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1630598"
+  },
+  {
+    "id": 203952,
+    "firstName": "Andrew",
+    "lastName": "Wiggins",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=203952"
+  },
+  {
+    "id": 1642873,
+    "firstName": "Amari",
+    "lastName": "Williams",
+    "team": "BOS",
+    "headshotUrl": "/proxy_image?id=1642873"
+  },
+  {
+    "id": 1630314,
+    "firstName": "Brandon",
+    "lastName": "Williams",
+    "team": "DAL",
+    "headshotUrl": "/proxy_image?id=1630314"
+  },
+  {
+    "id": 1642262,
+    "firstName": "Cody",
+    "lastName": "Williams",
+    "team": "UTA",
+    "headshotUrl": "/proxy_image?id=1642262"
+  },
+  {
+    "id": 1629684,
+    "firstName": "Grant",
+    "lastName": "Williams",
+    "team": "CHA",
+    "headshotUrl": "/proxy_image?id=1629684"
+  },
+  {
+    "id": 1631114,
+    "firstName": "Jalen",
+    "lastName": "Williams",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1631114"
+  },
+  {
+    "id": 1631119,
+    "firstName": "Jaylin",
+    "lastName": "Williams",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1631119"
+  },
+  {
+    "id": 1629026,
+    "firstName": "Kenrich",
+    "lastName": "Williams",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1629026"
+  },
+  {
+    "id": 1631109,
+    "firstName": "Mark",
+    "lastName": "Williams",
+    "team": "PHX",
+    "headshotUrl": "/proxy_image?id=1631109"
+  },
+  {
+    "id": 1630172,
+    "firstName": "Patrick",
+    "lastName": "Williams",
+    "team": "CHI",
+    "headshotUrl": "/proxy_image?id=1630172"
+  },
+  {
+    "id": 1630533,
+    "firstName": "Ziaire",
+    "lastName": "Williams",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1630533"
+  },
+  {
+    "id": 1629057,
+    "firstName": "Robert",
+    "lastName": "Williams III",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1629057"
+  },
+  {
+    "id": 1631246,
+    "firstName": "Vince",
+    "lastName": "Williams Jr.",
+    "team": "MEM",
+    "headshotUrl": "/proxy_image?id=1631246"
+  },
+  {
+    "id": 1629627,
+    "firstName": "Zion",
+    "lastName": "Williamson",
+    "team": "NOP",
+    "headshotUrl": "/proxy_image?id=1629627"
+  },
+  {
+    "id": 1630592,
+    "firstName": "Jalen",
+    "lastName": "Wilson",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1630592"
+  },
+  {
+    "id": 1630164,
+    "firstName": "James",
+    "lastName": "Wiseman",
+    "team": null,
+    "headshotUrl": "/proxy_image?id=1630164"
+  },
+  {
+    "id": 1642874,
+    "firstName": "Danny",
+    "lastName": "Wolf",
+    "team": "BKN",
+    "headshotUrl": "/proxy_image?id=1642874"
+  },
+  {
+    "id": 1627824,
+    "firstName": "Guerschon",
+    "lastName": "Yabusele",
+    "team": "NYK",
+    "headshotUrl": "/proxy_image?id=1627824"
+  },
+  {
+    "id": 1642905,
+    "firstName": "Yang",
+    "lastName": "Hansen",
+    "team": "POR",
+    "headshotUrl": "/proxy_image?id=1642905"
+  },
+  {
+    "id": 1642443,
+    "firstName": "Jahmir",
+    "lastName": "Young",
+    "team": "MIA",
+    "headshotUrl": "/proxy_image?id=1642443"
+  },
+  {
+    "id": 1629027,
+    "firstName": "Trae",
+    "lastName": "Young",
+    "team": "WAS",
+    "headshotUrl": "/proxy_image?id=1629027"
+  },
+  {
+    "id": 1642959,
+    "firstName": "Chris",
+    "lastName": "Youngblood",
+    "team": "OKC",
+    "headshotUrl": "/proxy_image?id=1642959"
+  },
+  {
+    "id": 1642911,
+    "firstName": "Rocco",
+    "lastName": "Zikarsky",
+    "team": "MIN",
+    "headshotUrl": "/proxy_image?id=1642911"
+  },
+  {
+    "id": 1627826,
+    "firstName": "Ivica",
+    "lastName": "Zubac",
+    "team": "LAC",
+    "headshotUrl": "/proxy_image?id=1627826"
+  }
+]
